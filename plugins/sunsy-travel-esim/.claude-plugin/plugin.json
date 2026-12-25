@@ -11,6 +11,9 @@
   "homepage": "https://mcp.sunsy.app/buy",
   "repository": "https://github.com/sunsyapp/travel-esim-agent-kit",
   "privacyPolicyUrl": "https://sunsy.app/privacy",
+  "termsOfServiceUrl": "https://sunsy.app/terms",
+  "supportUrl": "https://sunsy.app/help",
+  "documentationUrl": "https://mcp.sunsy.app/buy",
   "license": "MIT",
   "keywords": ["esim", "travel", "mobile-data", "shopping", "stripe", "mcp"]
 }
