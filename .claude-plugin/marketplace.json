@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "sunsy-travel-esim",
-      "source": "./",
+      "source": "./plugins/sunsy-travel-esim",
       "description": "Buy a travel eSIM for a trip: find a plan, order it, pay with Stripe after the user says yes, get the activation code"
     }
   ]

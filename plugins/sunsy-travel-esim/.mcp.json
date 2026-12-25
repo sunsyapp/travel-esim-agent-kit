@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sunsy": {
+      "type": "http",
+      "url": "https://mcp.sunsy.app/buy/mcp"
+    }
+  }
+}
