@@ -1,0 +1,10 @@
+{
+  "name": "sunsy-travel-esim",
+  "version": "1.0.0",
+  "description": "Buy a travel eSIM for a trip: find a plan, order it, pay with Stripe after the user says yes, get the activation code.",
+  "mcpServers": {
+    "sunsy": {
+      "httpUrl": "https://mcp.sunsy.app/buy/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Sunsy travel eSIM for AI agents",
+  "description": "MCP server and HTTP API to find, order and pay for a travel eSIM for 200+ destinations. Pays with a Stripe shared payment token or HTTP 402. No account and no key. Test tokens run a whole order without a charge.",
+  "folders": [],
+  "excludeFiles": ["LICENSE"],
+  "rules": [
+    "Show the user the plan, the final total and the refund rule, and wait for a clear yes, before you call pay_order.",
+    "Never pay an order twice. If the status is processing, call get_order again after a few seconds.",
+    "Use the test token spt_test_success while you develop. It charges nothing and creates no eSIM.",
+    "Show the activation code only to the buyer. Whoever has it can install the eSIM."
+  ]
+}

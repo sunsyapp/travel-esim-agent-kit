@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.sunsy/travel-esim-buy",
+  "title": "Sunsy: buy a travel eSIM",
+  "description": "Buy a travel eSIM for 200+ destinations: find a plan, order, pay with Stripe, top up, get help.",
+  "version": "1.0.1",
+  "websiteUrl": "https://mcp.sunsy.app/buy",
+  "repository": {
+    "url": "https://github.com/sunsyapp/travel-esim-agent-kit",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://sunsy.app/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sunsy.app/buy/mcp"
+    }
+  ]
+}

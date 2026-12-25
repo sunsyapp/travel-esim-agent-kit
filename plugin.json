@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sunsy-travel-esim",
+  "version": "1.0.0",
+  "description": "Buy a travel eSIM for a trip: find a plan for 200+ destinations, order it, pay with Stripe after the user says yes, get the activation code, top up and get help. No account and no key.",
+  "author": {
+    "name": "Sunsy",
+    "email": "hello@sunsy.app",
+    "url": "https://sunsy.app"
+  },
+  "homepage": "https://mcp.sunsy.app/buy",
+  "repository": "https://github.com/sunsyapp/travel-esim-agent-kit",
+  "license": "MIT",
+  "keywords": ["esim", "travel", "mobile-data", "shopping", "stripe", "mcp"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "sunsy",
+  "description": "Travel eSIMs that an AI agent can buy for its user",
+  "owner": {
+    "name": "Sunsy",
+    "email": "hello@sunsy.app"
+  },
+  "plugins": [
+    {
+      "name": "sunsy-travel-esim",
+      "source": "./",
+      "description": "Buy a travel eSIM for a trip: find a plan, order it, pay with Stripe after the user says yes, get the activation code"
+    }
+  ]
+}
