@@ -3,6 +3,7 @@
   "projectTitle": "Sunsy travel eSIM for AI agents",
   "description": "MCP server and HTTP API to find, order and pay for a travel eSIM for 200+ destinations. Pays with a Stripe shared payment token or HTTP 402. No account and no key. Test tokens run a whole order without a charge.",
   "folders": [],
+  "excludeFolders": ["plugins"],
   "excludeFiles": ["LICENSE"],
   "rules": [
     "Show the user the plan, the final total and the refund rule, and wait for a clear yes, before you call pay_order.",
