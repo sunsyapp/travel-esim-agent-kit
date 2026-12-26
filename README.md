@@ -101,6 +101,22 @@ Put this into `~/.cursor/mcp.json`, or into `.cursor/mcp.json` in your project:
 }
 ```
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=sunsy&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.sunsy.app%2Fbuy%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Or put this into `~/.kiro/settings/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "sunsy": {
+      "url": "https://mcp.sunsy.app/buy/mcp"
+    }
+  }
+}
+```
+
 ### OpenAI Agents SDK
 
 ```python
